@@ -1,0 +1,22 @@
+# === 视频和大媒体文件（不同步到 Git）===
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# === 图片（可选，看需要）===
+# *.png
+# *.jpg
+# *.jpeg
+
+# === Obsidian 工作区文件（可选忽略）===
+# .obsidian/workspace.json
+
+# === Copilot 私密对话记录（建议忽略）===
+# copilot/copilot-conversations/
+
+# === 系统垃圾 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.trash/
